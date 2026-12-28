@@ -3,8 +3,8 @@
     "jackett-src": {
       "flake": false,
       "locked": {
-        "lastModified": 1798091925,
-        "narHash": "sha256-clBKFh4anKcXhfLKlGOHBkTS1C4uB8Xku1YbIxrnpmg=",
+        "lastModified": 1798350041,
+        "narHash": "sha256-VdAXuN51l0ZB2849sLVSt/3MPyvTz163F5yLmk6Utlo=",
         "type": "tarball",
         "url": "https://github.com/Jackett/Jackett/releases/latest/download/Jackett.Binaries.LinuxAMDx64.tar.gz"
       },
